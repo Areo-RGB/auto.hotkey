@@ -1,0 +1,10 @@
+[
+  {
+    "title": "DeepWiki",
+    "prompt": "Can you create a Html wiki for repo. Optimized for AI."
+  },
+  {
+    "title": "Serena",
+    "prompt": "Activate the current dir as project using serena"
+  }
+]

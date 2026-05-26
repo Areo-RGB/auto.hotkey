@@ -1,0 +1,8 @@
+Proc: WindowsTerminal.exe | CursorHandle: 65539 | HandHandle: 65567 | isBrowser: 0
+Proc: google.exe | CursorHandle: 65541 | HandHandle: 65567 | isBrowser: 0
+Proc: google.exe | CursorHandle: 65539 | HandHandle: 65567 | isBrowser: 0
+Proc: chrome.exe | CursorHandle: 65539 | HandHandle: 65567 | isBrowser: 1
+Proc: WindowsTerminal.exe | CursorHandle: 65539 | HandHandle: 65567 | isBrowser: 0
+Proc: EXCEL.EXE | CursorHandle: 264365 | HandHandle: 65567 | isBrowser: 0
+Proc: chrome.exe | CursorHandle: 65567 | HandHandle: 65567 | isBrowser: 1
+Proc: WindowsTerminal.exe | CursorHandle: 65539 | HandHandle: 65567 | isBrowser: 0
